@@ -4,7 +4,7 @@ API for generating model outputs to support process-gambling.
 
 ## Requirements
 
-- python 3.12
+- python3.15
 - Odds-API key: [Odds-API Subscription](https://dash.the-odds-api.com/api-subscriptions)
 
 ## Walkthrough
